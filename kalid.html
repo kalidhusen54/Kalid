@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalidosheek Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#686f43c0;
+}
+
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+display:flex;
+justify-content:flex-end;
+padding:20px;
+transition:0.4s;
+z-index:1000;
+}
+
+nav.scrolled{
+background:rgba(185, 24, 24, 0.8);
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:rgb(101, 10, 60);
+}
+
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+
+
+background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+url('image.png');
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+
+.slide-text{
+overflow:hidden;
+white-space:nowrap;
+}
+
+.slide-text span{
+display:inline-block;
+animation:slideText 8s linear infinite;
+}
+
+@keyframes slideText{
+0%{transform:translateX(100%);}
+100%{transform:translateX(-100%);}
+}
+
+
+.btn{
+margin-top:20px;
+padding:10px 20px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn:hover{
+background:orange;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.about{
+background:rgb(112, 112, 65);
+}
+
+.about-container{
+display:flex;
+gap:40px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.about-img img{
+width:200px;
+border-radius:10px;
+}
+.services{
+background:#222;
+color:white;
+}
+
+.services p{
+margin:10px 0;
+}
+.skills{
+background:rgb(30, 204, 120);
+}
+
+.bar{
+width:80%;
+background:#ddd;
+margin:10px auto;
+}
+
+.bar div{
+height:20px;
+background:red;
+}
+
+
+.contact{
+background:rgb(102, 215, 215);
+}
+
+.contact-container{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+width:300px;
+}
+
+.contact input,
+.contact textarea{
+margin:5px 0;
+padding:10px;
+}
+
+.send{
+background:rgb(54, 199, 32);
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+
+.social-icons{
+margin-top:10px;
+}
+
+.social-icons a{
+color:white;
+font-size:20px;
+margin:0 10px;
+transition:0.3s;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+position:relative;
+}
+
+
+.top{
+position:absolute;
+right:20px;
+bottom:20px;
+background:red;
+color:white;
+padding:5px 10px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<nav id="navbar">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h1>Hello, I am Kalidosheek</h1>
+
+<div class="slide-text">
+<span>| Hii, I am Kalidosheek Grade 11 web design student |</span>
+</div>
+
+<a href="#" class="btn">Contact on Telegram</a>
+</section>
+
+
+<section class="about" id="about">
+<h2>About Me</h2>
+
+<div class="about-container">
+<div class="about-img">
+<img src="photo_2026-04-08_19-38-07.jpg">
+</div>
+
+<div>
+<p>My name is Kalidosheek. I am a 17-year-old student focused on building a better future and becoming a trader.</p>
+</div>
+</div>
+
+</section>
+
+
+<section class="services" id="services">
+<h2>My Services</h2>
+
+<p><b>Driver:</b> I provide safe and responsible driving services.</p>
+<p><b>Commission Job:</b> I work based on tasks and earn through completed jobs.</p>
+<p><b>Forex:</b> I trade currencies and learn financial market skills.</p>
+
+</section>
+
+<section class="skills" id="skills">
+<h2>My Creative Skills</h2>
+
+<p>I am a creative and hardworking person with different skills that help me grow every day.
+     I have experience in driving, commission-based work, and forex trading.
+     I enjoy learning new things and improving myself step by step. 
+My creativity helps me solve problems, think in different ways, and achieve my goals with confidence.<b><i> Thanks!</i></b>
+</p>
+
+<button class="btn">Read More</button>
+
+<div class="bar"><div style="width:92%"></div></div>
+<p>Driving 92%</p>
+
+<div class="bar"><div style="width:88%"></div></div>
+<p>Commission Job 88%</p>
+
+<div class="bar"><div style="width:61%"></div></div>
+<p>Forex 61%</p>
+
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Me</h2>
+
+<div class="contact-container">
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<input type="text" placeholder="Subject">
+<textarea placeholder="Message"></textarea>
+<button class="send">Send Message</button>
+</form>
+
+<div>
+<h3>Contact me here!</h3>
+<p>Addis Ababa, Kenteri</p>
+<p>📞 +2519**</p>
+<p>✉ kalidoshakee@gmail.com</p>
+
+<div class="social-icons">
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Kalidosheek</p>
+<div class="top" onclick="location.href='#home'">^</div>
+</footer>
+
+<script>
+window.addEventListener("scroll", function(){
+document.getElementById("navbar")
+.classList.toggle("scrolled", window.scrollY > 50);
+});
+</script>
+
+</body>
+</html>
